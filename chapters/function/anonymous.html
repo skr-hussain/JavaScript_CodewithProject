@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>anonymous function</title>
+</head>
+<body>
+   <button class="my-button" >click me</button>
+
+   <script>
+      let sum = function(num1, num2){
+         return num1 + num2;
+      }
+
+      console.log(sum(3,4));
+
+     // let square = num => {
+      //   return num * num;
+      //}
+      let square = num => num * num;
+
+      console.log(square(30));
+
+      let alarm = function(){
+         console.log('subah ho gayi hai, uth jao.');
+      };
+      setTimeout(alarm, 2000);
+      console.log('Alarm set');
+
+
+      // using arrow function
+      let alarm1 = () => console.log(`Sam ho gayi hai , so jau. timerId:`);
+
+      let timerId = (alarm1, 10000);
+      console.log(`Alarm set timerid : ${timerId}`);
+
+      clearTimeout(timerId);
+
+      let intervalId = setInterval(alarm, 3000);
+      
+      setTimeout(() => clearInterval(intervalId), 6000);
+
+      
+   </script>
+</body>
+</html>

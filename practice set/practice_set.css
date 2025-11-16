@@ -1,0 +1,12 @@
+.bag-button{
+   color : black;
+   background-color: greenyellow;
+   border: none;
+   border-radius: 10px;
+   padding: 8px 12px;
+}
+.wish-button{
+   border: solid 2px black;
+   border-radius: 5px;
+   padding: 5px 12px;
+}

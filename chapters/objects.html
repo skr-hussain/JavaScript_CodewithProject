@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>objects</title>
+</head>
+<body>
+   <h1>objects def</h1>
+
+   <script>
+      let product ={
+        company : 'Mango',
+        price : 861, 
+        'item-name' : 'T_shirt',
+      };
+      console.log(product);
+      console.log(product.price);
+      console.log(product.company);
+
+      product.company = 'Banana';
+      console.log(product.company);
+      console.log(product);
+
+      console.log(product['company']);
+      let items = 'item-name';
+      console.log(product['item-name']);
+      console.log(product[items]);
+
+      delete product.company;
+      console.log(product);
+
+
+      let product2 = {
+         compony : 'Mango',
+         price : 543,
+         'item-name' : 'T-shirt',
+
+         displayPrice: function(){
+            console.log(`Price of the product is ${product2.price}`);
+            //or
+            console.log(`price of the product is ${this.price}`);
+         }
+      };
+      product2.displayPrice();
+
+      // primitive object// auutoboxing
+      console.log('I am studing at IITP'.length);
+      console.log('I am studing at IITP'.toLocaleUpperCase());
+      console.log("i am studing at IITP".replace('IITP','Indian Institute Of Technology Patna'));
+
+      // object references actual value changes, but variable copy  follow not actual value changes 
+      let a = 5;
+      let b = a;
+      console.log(`a = ${a}, b = ${b} `);
+
+      a = 6;
+      console.log(`a = ${a}, b = ${b} `);
+
+      let x = {num : 5};
+      let y = x;
+      console.log(`x = ${x.num}, y = ${y.num} `);
+
+      x.num = 10;
+      console.log(`x = ${x.num}, y = ${y.num} `);
+
+      // comparing object via references
+      console.log(x == y);
+      let p = {num : 10};
+      console.log(x == p);
+   </script>
+</body>
+</html>

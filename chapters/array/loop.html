@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>looping</title>
+</head>
+<body>
+   <h3>Loop for, while, do while</h3>
+
+   <script>
+      let num = 1;
+      while(num <= 10){
+         console.log(num);
+         num++;
+      }
+
+      console.log('final',num);
+
+      let x = 0;
+      do{
+         console.log(x);
+         //x++;
+      }
+      while(x++ < 5);
+
+      for(let i = 0; i < 10; i++){
+         console.log(i);
+      }
+
+      // check prime no
+      function isPrime(num){
+         for(let i = 2; i <= num/2; i++ ){
+            if(num % i == 0) return false;
+         }
+         return true;
+      }
+
+      console.log(isPrime(5));
+      console.log(isPrime(23453));
+
+      // print five conscutive num
+      let count = 0;
+      let number = 2;
+      while(count < 10){
+         if(isPrime(number)){
+            console.log(number);
+            count++;
+         }
+         number++;
+      }
+   </script>
+</body>
+</html>

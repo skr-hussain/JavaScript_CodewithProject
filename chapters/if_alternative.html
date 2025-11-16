@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>alternative</title>
+</head>
+<body>
+   <h1>if alternatives </h1>
+
+   <script>
+      let age = 32;
+      let result;
+      if(age > 18){
+         result = 'Adult';
+      }
+      else{
+         result = 'Kid';
+      }
+
+      console.log(result);
+      // ternary operator
+      result = age > 18 ? console.log('adult') : console.log('kid');
+
+      //guard operator
+      let num;
+      let final = num || 18;
+      console.log(num);
+
+      console.log(final);
+
+   </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>function</title>
+</head>
+<body>
+   
+   <h1>function for code reusable</h1>
+
+   <script>
+      let age  = 33;
+      console.log(`your age is ${age}`); 
+      age = 55;
+      console.log(`your age is ${age}`);
+
+      age = 4;
+      console.log(`your age is ${age}`);
+
+      //function
+      let num = 54;
+      function printNum(){
+         console.log(`your Num is ${num}`);
+      }
+      printNum();
+      num = 30;
+      printNum();
+      num = 60;
+      printNum();
+
+      // function with return 
+      function generateRandomMove(){
+         let random = Math.random();
+         let randomMove = random * 3;
+         return randomMove;
+      }
+      let randomMove = console.log(generateRandomMove());
+      console.log(generateRandomMove());
+      console.log(generateRandomMove());
+
+      // fucntion with paramete
+      function add(a, b){ // parameter declare
+         let sum = a + b;
+         return sum;
+      }
+      console.log(add(4,5));// argument passing , call by value
+      console.log(add(5,304));
+
+      // fuction for greeting
+      function greeting(name = 'prayash'){ // default vale
+         console.log(`Namaste ${name} uncle`);
+      }
+      greeting('rahul');
+
+   </script>
+</body>
+</html>

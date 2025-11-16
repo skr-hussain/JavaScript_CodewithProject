@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>json</title>
+</head>
+<body>
+   <h1>JSON and local storage</h1>
+
+   <script>
+      let product = {
+         name : 'Tshirt',
+         price : 43,
+         rating:{
+            stars : 4,
+            review : 542,
+         },
+      };
+      console.log(product);
+
+      let str = JSON.stringify(product);
+
+      console.log(typeof str);
+      console.log(str);
+
+      // convert string to object
+      let newProduct = JSON.parse(str);
+      console.log(newProduct);
+      console.log(typeof newProduct);
+
+      //localStorage.setItem('Name', 'KG Coding');
+      //localStorage.setItem('Shakir', 'Razia');
+
+      console.log(localStorage.getItem('Name'));
+      console.log(localStorage.getItem('Shakir'));
+      // wrong method give error
+      localStorage.setItem('product',product);
+      console.log(localStorage.getItem('product'));
+      // correct way to storage
+      localStorage.setItem('product',JSON.stringify(product));
+      console.log(localStorage.getItem('product'));
+
+      //removes item from local storage
+      localStorage.removeItem('price');
+      // clear 
+      //localStorage.clear();
+   </script>
+</body>
+</html>

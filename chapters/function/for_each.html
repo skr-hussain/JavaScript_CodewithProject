@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>Document</title>
+</head>
+<body>
+  
+   <script>
+      let arr = [2,3,4,5];
+      for(let i = 0; i < arr.length; i++){
+         console.log(arr[i]);
+      }
+
+      console.log('now by using for loop');
+      // for each
+   arr.forEach(function(i){
+      console.log(i);
+   });
+
+   // make this with arrow function
+   arr.forEach((i) => console.log(i));
+
+   // for index
+   function search(arr, num){
+      for(let i = 0; i < arr.length; i++){
+         if(arr[i] == num){
+            console.log(`element found at ${i}`);
+            return;
+         }
+      }
+      console.log('element does not found');
+   }
+
+   search(arr, 4);
+   search(arr, 7);
+
+   // using foreach return similer to continue // cant stop iteration
+
+   //array filter
+   let nums = [1,2,3,4,5,6,7,8,9];
+   let even = nums.filter((it, index) => {
+      if(it % 2 === 1){
+        return false; 
+      }
+      else {
+         return true;
+      }
+   });
+   console.log(even);
+
+   // more precise way
+   let newEvens = nums.filter((it, index) => {
+      return it % 2 === 0;
+   });
+   console.log(newEvens);
+
+
+   // map used to modified elemetn
+   let square = nums.map(it => it*it);
+   console.log(square);
+   </script>
+</body>
+</html>

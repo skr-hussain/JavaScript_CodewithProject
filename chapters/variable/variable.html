@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>variable</title>
+</head>
+<body>
+   
+   <h1>Area of circle : </h1>
+   <h2 id="areaCircle" onlick="document.querySelector('#areaCircle').innerText = area";>Calculate</h2>
+
+   <script>
+      let pi = 3.14159265359;
+      let radius = 4;
+      let area = pi * radius * radius;
+      document.querySelector('#areaCircle').innerText = area;
+
+      let welcomeMessage = 'Hello Friends';
+      console.log(welcomeMessage);
+
+      let bagValue = Math.round(((15599 - (10/100 * 15599)) - 272 + (2499 - ( 41/100 * 2499)) - 29 - 25 * 20) * 118/100);
+      let bagSummary = `Your final Myntra Bag amount is ${bagValue}`;
+
+      console.log(bagSummary);
+
+      let a = 6;
+      a = a + 4;
+      console.log(a);
+
+      let b = 3;
+      a += b;
+      console.log('we are printing a value : ',a);
+
+      
+   </script>
+</body>
+</html>

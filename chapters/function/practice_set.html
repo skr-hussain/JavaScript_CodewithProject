@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+   <title>practice</title>
+   <style>
+      .btn-subscriber{
+         height: 20px;
+         width: 80px;
+         font: 15px;
+         background-color: red;
+         color: white;
+         border: none;
+         border-radius: 5px;
+      }
+      .size-double{
+         font-size: 30px;
+         height: 40px;
+         width: 160px;
+      }
+   </style>
+</head>
+<body>
+
+   <!-- button doulbe after click -->
+    <!-- <button class="btn-subscriber" onclick="setTimeout(doubleSize, 2000);">Subscribe</button> -->
+   
+   <button class="btn-subscriber">Subscribe</button>
+   <script>
+      let multiple = function mul(num1, num2){
+         return num1*num2;
+      };
+      console.log(multiple(4,5));
+
+      // same work using arraw function
+      let multiple1 = (num1,num2) => num1 * num2;
+      console.log(multiple1(5,6));
+
+      // print twice calling ones
+      let printGreeting = () => console.log('Good Morning');
+      let runTwice = callFunction => {
+         callFunction();
+         callFunction();
+      }
+      runTwice(printGreeting);
+
+      // double the size of button
+      let buttonElement = document.querySelector('.btn-subscriber');
+      buttonElement.addEventListener('click', event => setTimeout(doubleSize, 2000))
+
+      function doubleSize(){
+         
+         buttonElement.classList.add('size-double');
+      }
+   </script>
+</body>
+</html>

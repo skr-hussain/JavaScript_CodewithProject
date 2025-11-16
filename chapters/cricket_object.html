@@ -1,0 +1,131 @@
+ <!-- game b/w user and computer , choose bat ball and bicket combination will win  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>cricketGame</title>
+   <style>
+      body{
+         text-align: center;
+      }
+   </style>
+</head>
+<body>
+   <h1>Bat Ball Stump Game</h1>
+   <button class="btn" onclick="
+   let computerChoice = computerChoiceGen();
+   //const userChoiceMsg = 'you have choosen Bat';
+
+   let resultMsg = getResult('Bat', computerChoice);
+
+   showResult('Bat', computerChoice, resultMsg);
+  
+   ">Bat</button>
+
+   <button onclick="
+
+    computerChoice = computerChoiceGen();
+   //const userChoiceMsg = 'you have choosen Bat';
+
+   resultMsg = getResult('Ball', computerChoice);
+
+   showResult('Ball', computerChoice, resultMsg);
+
+   ">Ball</button>
+
+   <button onclick="
+      computerChoice = computerChoiceGen();
+   //const userChoiceMsg = 'you have choosen Bat';
+
+     resultMsg = getResult('Stump', computerChoice);
+
+   showResult('Stump', computerChoice, resultMsg);
+   
+   ">Stump</button>
+
+   <script>
+
+      let score = {
+        win : 0,
+        loss : 0,
+        tie : 0, 
+        displayScore: function(){
+         return `Won : ${score.win}, Lost: ${score.loss}, Tie: ${score.tie}`;
+        }
+      };
+
+      function computerChoiceGen(){
+         
+         let randomNumber = Math.random() * 3;
+         
+         if(randomNumber > 0 && randomNumber <= 1){
+            return 'Bat';   
+         }
+         else if(randomNumber > 1 && randomNumber <= 2){
+            return 'Ball';
+         }
+         else{
+            return 'Stump';
+         }
+      }
+
+      function getResult(userMove, computerMove){
+         if(userMove == 'Bat'){
+            if(computerMove == 'Ball'){
+               score.win++;
+               return 'user Won.';
+            }
+            else if(computerMove == 'Bat'){
+               score.tie++;
+               return `it's a tie `;
+            }
+            else if(computerMove == 'Stump'){
+               score.loss++;
+               return 'Computer has won';
+            }
+         }
+         else if(userMove === 'Ball'){
+            if(computerMove == 'Ball'){
+                score.tie++;
+               return `it's a tie`;
+            }
+            else if(computerMove === 'Bat'){
+                score.loss++;
+               return 'computer has won';
+            }
+            else if(computerMove === 'Stump'){
+                 score.win++;
+               return 'user has won';
+            }
+         }
+         else if(userMove === 'Stump'){
+            if(computerMove == 'Stump'){
+                score.tie++;
+               return  `it's a tie  `;
+            }
+            else if(computerMove == 'Bat'){
+                 score.win++;
+               return 'user has won';
+            }
+            else if(computerMove == 'Ball'){
+                score.loss++;
+               return 'Computer has won';
+            }
+         }
+      }
+
+      function showResult(userMove, computerMove, result){
+         console.log(score);
+         alert(`You have chosen ${userMove}. Computer choice is ${computerMove} and 
+         
+         ${result} 
+         
+         ${score.displayScore()}
+         
+         `);
+      }
+     
+   </script>
+</body>
+</html>

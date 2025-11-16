@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <title>array</title>
+</head>
+<body>
+   
+   <script>
+      let num = [1,2,3,4,5,6];
+      console.log(num);
+      console.log(num[2]);
+      console.log(num[4]);
+
+      //array not fixed type
+      let arr = [1, true, null, 'asad'];
+      console.log(arr);
+      console.log(arr[3]);
+
+      console.log(typeof arr);
+
+      // function of array
+      console.log(Array.isArray(arr));//true
+
+      let obj = {num : 34};
+      console.log(Array.isArray(obj));// false
+
+      // for arr length
+      console.log(arr.length);
+      arr.push(4);
+      console.log(arr);
+      // delete element
+      console.log('popped ' + arr.pop());
+
+      // add and delete from front shift/unshift
+      
+      //splice 
+      arr2 = [1,2,3,4];
+      console.log(arr2);
+      arr2.splice(1,2); // from index 1 delete 2 element
+      console.log(arr2);
+
+      //toString 
+      arr2 = [1,2,3,4];
+      console.log(arr2.toString());
+      console.log(typeof arr2);
+
+      let numbers = [2,1,7,3,4,9,5];
+      console.log(numbers.sort());
+
+      // valueof it copy/reference array create
+      console.log("arr value", arr);
+      let arr3 = arr.valueOf();
+      arr3[0] = 44;
+      console.log(arr3);
+      console.log(arr);
+   </script>
+</body>
+</html>
